@@ -79,7 +79,7 @@ Change these to fit. Drop any line that doesn't apply.
 
 > Dear [first name],
 >
-> Thank you for serving on the [committee]. You should have an email invitation to our new review site. Please accept it with the same email address it was sent to. This short video shows how: https://videos.wetlandcert.org/how-to-sign-in/v1.mp4
+> Thank you for serving on the [committee]. You should have an email invitation to our new review site. Please accept it with the same email address it was sent to. This short video shows how: https://videos.wetlandcert.org/how-to-sign-in/v2.mp4
 >
 > If the link no longer works, let me know and I'll send a new one.
 

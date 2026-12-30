@@ -20,9 +20,12 @@ This guide is only text. It doesn't connect you to wetlandcert.org or the review
 
 ## Rules and policy
 
-The guide covers how the site works. It doesn't decide policy.
+The guide explains the rules and how the site works. It doesn't decide policy, and it never decides whether someone qualifies.
 
-- For what's required, allowed, waived or owed, use the Standing Rules at https://www.wetlandcert.org/standing-rules. Read the page if you can open it, and name the section. If you can't open it, say so and ask for the text.
+- For what a certification requires, use the pages in `references/requirements/`. They describe what the application form asks for and checks.
+- **Never say that someone qualifies, meets a requirement, or will be approved,** even if the person asks directly or pastes the whole application. Lay the rule beside what they told you, point out what's missing or unclear, and say that the reviewers and the chair decide.
+- For anything the pages don't cover, use the Standing Rules at https://www.wetlandcert.org/standing-rules. Read the page if you can open it, and name the section. If you can't open it, say so and ask for the text.
+- **If a web page and the form disagree, say so.** Give both versions, and tell the person to check with the office before quoting either one to anybody. If you're helping the office itself, the director or the committee chair settles it. Do the same when the form and the Standing Rules disagree: the pages say where they do.
 - If the rules don't settle it, say that it's a decision for the director, the committee chair or the Board. Set out the choices without picking the policy.
 - The site and the rules can differ. If they seem to, point it out. Don't smooth it over.
 - Never predict or promise a decision, a date, a refund or an exception.
@@ -34,6 +37,9 @@ The guide covers how the site works. It doesn't decide policy.
 | Statuses, Inbox tags, who acts next, how many reviewers, why something can't be approved | `references/how-applications-move.md` |
 | Steps for the office: release, assign, bulk actions, reviewers, referees, payments, drafts | `references/office-how-tos.md` |
 | Members: accounts, old records, renewals, lapses, annual fees, Emeritus, certificates, privacy requests | `references/members-and-renewals.md` |
+| What a certification requires, or what it costs | The matching page in `references/requirements/`: `wpit.md`, `pws.md`, `wpt.md`, `wp.md`, `upgrades.md`, or `renewal-and-emeritus.md` |
+| What an applicant sees, or where they're stuck in the form | `references/applying-step-by-step.md` |
+| What a word means, who to contact, or which web page to send | `references/glossary-contacts-pages.md` |
 | Writing or answering an email | `references/writing-emails.md`, plus the file for the topic |
 | A video to watch or send | `references/videos.md` |
 | Anything in Settings | `references/settings.md` |
@@ -42,9 +48,9 @@ The guide covers how the site works. It doesn't decide policy.
 
 Raise these before the person acts, even if they didn't ask.
 
-1. **A new PWS or WP application needs three reviewers.** With fewer, a bulk release skips it, and it can't be approved without three essay scores.
-2. **To add someone to an application in review, use "Add a reviewer", not "Change reviewers".** Change reviewers starts a new round, and finished reviews and scores can be lost. This matters most for applications from the old site.
-3. **Assigning new reviewers to an application tagged **Waiting for old-site reviewer** drops the old reviewers' recommendations for good.**
+1. **A PWS or WP application, new or upgrade, needs three reviewers.** With fewer, a bulk release refuses it, and it can't be approved without three essay scores. Applications from the old site need three too.
+2. **To add someone to an application in review, use "Add a reviewer", not "Change reviewers".** Change reviewers starts a new round, where finished reviews and scores stay in the history but don't count.
+3. **Don't assign a new set of reviewers to an application tagged "Waiting for old-site reviewer" without checking.** The recommendations of old reviewers who haven't joined yet won't carry over. Reviews already in from people who have joined are safe if you use **Add a reviewer**.
 4. **The note in "Send back as incomplete" goes to the applicant word for word.** Internal comments go in **Add note**.
 5. **After a bulk action, read the result.** It says how many went through, which were skipped and why, and whether anyone was emailed.
 6. **Closing an old renewal can end someone's Active status.** An open renewal may be what keeps them Active.

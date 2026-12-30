@@ -14,7 +14,7 @@ Use **Find a person** at the top of the left menu. It takes any part of a name, 
    - **Release to** the committee: pick the chair of record and the reviewers. New PWS and WP need three.
    - **Send back as incomplete:** write the note and tick the sections to fix. The applicant reads the note word for word.
    - **Add note:** only staff see it, and nothing else changes.
-4. Make sure the status changed. After a release it should say **In review**.
+4. Make sure the status changed. After a release it should say **In review**. Emeritus has no reviewers: it goes straight to the chair for a decision.
 
 ## Release or assign several at once
 
@@ -33,7 +33,18 @@ Bulk actions work one committee at a time. New PWS and WPIT applications are the
 
 If the page says **We didn't get an answer**, check **Bulk changes** before trying again.
 
-Handle new PWS and WP applications separately from ones that need fewer reviewers, because the same people go on every ticked application in a release.
+**Skipped** means it wasn't at the office's check, or was past the first 50. **Not done** means the site refused it, and the reason is beside it. The common reasons for either:
+
+| Reason | What to do |
+|---|---|
+| Too few or too many reviewers for that kind of application. PWS and WP, new or upgrade, need exactly three | Release it again with the right number |
+| Required references aren't in | Wait, or open it and use **Release anyway** with a reason |
+| Possible existing member | Link the record or dismiss the question on its page, then release it |
+| A reviewer declared a conflict, or is the applicant | Choose someone else |
+| It isn't at the office's check any more | Nothing. Someone already released it or sent it back |
+| Not done yet (50 at a time) | Run it again for the rest |
+
+Handle PWS and WP applications separately from ones that need fewer reviewers, because the same people go on every ticked application in a release.
 
 ## "Did it go through?"
 
@@ -42,13 +53,15 @@ Handle new PWS and WP applications separately from ones that need fewer reviewer
 3. Each person is listed as **Done**, **Skipped** or **Not done**. The **Why** column gives the reason.
 4. Fix the reason and release those again.
 
+For someone who'd rather watch: **See what your bulk release did**, https://videos.wetlandcert.org/see-what-your-bulk-release-did/v1.mp4
+
 **Undo this batch** on the same page puts back every application that hasn't moved on since.
 
 For everything from a given day, use **Reports**, then **Releases and assignments**. It shows one row for each application. A **red** tag means someone has to act:
 
 - **Not told: review waiting:** a reviewer was never emailed and hasn't opened it
 - **Needs a third reviewer**, or more
-- **Waiting on** a named old-site reviewer who hasn't signed up
+- **Waiting on** a named old-site reviewer who hasn't signed up. Ask them to join, or stop waiting for them
 - **Email failed**
 - **No chair of record**
 
@@ -61,6 +74,7 @@ Open the application and use the panel on the right. If there's a **Reviewers** 
 | To | Use |
 |---|---|
 | Add someone alongside the current reviewers | **Add a reviewer to round 1** (the number is the current round). If you don't see it, click **Add a reviewer to this round** to open it. Tick only the new person, then press **Add**. Finished reviews and scores stay |
+| Fill a gap on an old PWS or WP application | The same **Add a reviewer**. These need three. If one is still **Waiting for old-site reviewer**, count that person as one of the three, and add only what's missing |
 | Swap someone who hasn't submitted | **Withdraw** beside their name, with a replacement |
 | Start a new round | **Change reviewers (new round)**. Reviews and scores already in don't count in the new round, on new-site and old-site applications alike. They stay in the history |
 
@@ -69,7 +83,7 @@ Open the application and use the panel on the right. If there's a **Reviewers** 
 - Someone who isn't listed isn't on that committee. Add them in **Staff** first.
 - To change who gets the notices, use **Change the chair of record**.
 
-**Waiting for old-site reviewers:** the names are on the row. If one has said they won't join, open the application, find **Old-site reviewers**, open **Not coming**, then press **Stop waiting for** that person (Admins only; a reason is optional). Reviews already in stay. Then add whoever is still needed.
+**Waiting for old-site reviewers:** the names are on the row. If one has said they won't join, open the application, find **Old-site reviewers**, open **Not coming**, then press **Stop waiting for** that person (Admins only; a reason is optional). Reviews already in stay. Then add whoever is still needed. To see whether someone has been invited, look for them in **Staff**. If they aren't there, use **Add staff**.
 
 ## A reviewer isn't responding
 
@@ -83,7 +97,7 @@ Open the application and use the panel on the right. If there's a **Reviewers** 
 
 ## References and referees
 
-- Required: three Form Cs for PWS, WPIT, WP and WPT. For applicants outside the continental US and Canada, it's letters instead: five for some certifications, three for others. The application shows the number. Renewals need none.
+- PWS and WP applicants list five references, and at least three complete Form C. WPIT and WPT applicants list three, and all three complete it. Outside the continental US and Canada it's letters instead: five for PWS and WP, three for WPIT and WPT. Upgrades differ: see `requirements/upgrades.md`. Renewals need none.
 - A dot shows each referee: green returned, grey waiting, red declined, empty not asked.
 - A link works for 30 days. A new link replaces the old one. The site also sends reminders by itself.
 
@@ -101,6 +115,7 @@ Open the application and use the panel on the right. If there's a **Reviewers** 
 
 | Situation | What to do |
 |---|---|
+| Is it paid? | For an application or renewal fee, open the application and look at the **Fee** box: **Paid** with a date, or **Not paid**. A waived fee still says **Not paid**, and the waiver is in the application's history. For annual fees and payments from the old site, look at **Payments** on their member page |
 | Paid by card | Nothing. It records itself |
 | Paid by check | Open the application, or the member for an annual fee, then **Record offline payment** |
 | Waive a fee | **Waive the fee** on the application, with a reason |
@@ -108,7 +123,7 @@ Open the application and use the panel on the right. If there's a **Reviewers** 
 | Refund | Done in Stripe. The site updates by itself. It doesn't withdraw the application |
 | Stuck on "Confirming" | Wait a few minutes, check Stripe, then write to Brand Engine |
 
-Never tell someone to pay again until you've checked **Payments** on their member page, including payments from the old site.
+Never tell someone to pay again until you've checked **Payments** on their member page, including payments from the old site. If that shows the fee was paid but the **Fee** box says **Not paid**, don't ask for it again. Send the details to Brand Engine.
 
 ## People who started but didn't submit
 

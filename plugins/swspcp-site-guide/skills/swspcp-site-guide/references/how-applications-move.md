@@ -56,7 +56,7 @@ An application can have more than one tag. A tag goes away once its job is done.
 | **Check & assign** | New to the office. Check it, then release it or send it back | Office |
 | **Assign** | Needs a chair of record and reviewers | Office |
 | **Reviewers** | Has a chair, needs reviewers | Office |
-| **Waiting for old-site reviewer** | From the old site. Its old reviewers haven't joined the new site yet | Nobody. It continues when they join. The office can assign new reviewers, but the old recommendations are then lost |
+| **Waiting for old-site reviewer** | From the old site. Its old reviewers haven't joined the new site yet | Nobody right away. It continues when they join, so make sure they've been invited. The office can assign new reviewers instead, but then the recommendations of those who haven't joined don't carry over |
 | **Replace** | A reviewer declared a conflict or handed the review back | Office |
 | **Decide** | Ready for a decision | Chair |
 | **Exception** | An exception request needs its decision | Renewal Committee chair |
@@ -98,7 +98,7 @@ Applicants only ever read the office's or chair's note. They never see reviewers
 
 - Required references aren't in. **Release anyway** exists, but needs a reason that chairs can read.
 - It has a strong **Possible existing member** match. Link or dismiss it first.
-- No chair or reviewers were picked, or too few.
+- No chair or reviewers were picked, or too few. (Emeritus needs only a chair.)
 
 ## Why it can't be approved
 

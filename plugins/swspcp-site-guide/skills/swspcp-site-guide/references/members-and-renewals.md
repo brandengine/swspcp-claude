@@ -24,32 +24,33 @@ Open the member, press **Edit** on the right group, change it, check the before 
 
 A certification runs five years, and renewal opens a year before the renewal date. The member applies on their account.
 
-They need 10 points over the five years, at least 3.125 of them from categories B to G, plus the 2-hour ethics course and annual fees up to date. For what earns points, use the Standing Rules, Section 25 (Section 39 for WP).
+They need 10 points over the five years, at least 3.125 of them from categories B to G, plus the 2-hour ethics course and annual fees up to date. What earns points is in `requirements/renewal-and-emeritus.md`.
 
 | Where they are | What they can do |
 |---|---|
 | Within a year before the date | Renew |
 | Up to a year past the date | Renew. The form adds a grace request, which the Renewal Committee decides |
-| More than a year past | Apply again as new, under the current rules |
+| More than a year past, or a grace year already used up | Apply again as new, under the current rules |
 | Short on points or missing the ethics course | Submit with a **Request an exception** step. The committee votes on it |
 
 - **Exception requests can't cover unpaid annual fees.**
-- A renewal the office or a chair sent back stays open. The member fixes that one and doesn't start another. A renewal first submitted on or before the renewal date, then sent back, can be resubmitted without a grace request, however late that is.
+- A renewal the office or a chair sent back stays open. The member fixes that one and doesn't start another. If it was first submitted on or before the renewal date, the site currently accepts it back without a grace request, even after the date. **Check with the office (the director or the Renewal Committee's chair) before promising that to a member.**
 - An open renewal carried over from the old site can keep someone **Active (renewal pending)** until it's decided. This temporary rule stops after March 31, 2027.
 - After approval, the new date is five years from the old date, not from the approval.
 
 **Lapsed** means less than a year past the date. **Expired** means more than a year.
 
-**Senior** isn't a separate application. A PWS or WP with 15 or more years in good standing gets it when their renewal is approved.
+**Senior** isn't a separate application. A PWS or WP first certified 15 or more years ago gets it when their renewal is approved.
 
 **A renewal reminder from the old system:** if its link ends in `renewal_application.html`, the old system sent it. The member can ignore that link and use their account on the new site. Tell Brand Engine that the old system is still sending them.
 
 ## Annual fees
 
 - Members pay under **Payments** on their account: this year and last year.
-- Fees for 2026 and earlier were due January 1. From 2027, each is due on the month and day of the member's renewal date.
+- Fees for 2026 and earlier were due January 1. From 2027, each is due on the month and day of the member's renewal date. That's what the site does. The Standing Rules, Section 20, say it's due when the Business Office sends a bill, so check with the director before quoting a due date.
+- There's no annual fee in the year someone is certified. Their first is due the next year.
 - An unpaid fee doesn't change someone's status, but it can stop a renewal from being approved.
-- Amounts depend on the country and are listed at https://www.wetlandcert.org/fees. Don't quote one from memory.
+- Amounts depend on the country and are listed at https://www.wetlandcert.org/fees. The amounts are also on each page in `requirements/`. Don't quote one from memory.
 - The certification annual fee is separate from Society of Wetland Scientists membership dues.
 
 ## Emeritus
@@ -60,7 +61,21 @@ For retired PWS and WP holders: 65 or older with 10 years certified, or 60 or ol
 
 ## Needs review
 
-This flag means an old record's status and renewal date disagree. Choose what's true, with a note: mark as lapsed, keep active with a new date, or give a grace year. Nobody is emailed, but the public status changes at once. If a renewal was submitted on time, leave the status for the Renewal Committee's decision.
+This flag means an old record's status and renewal date disagree. The office decides what's true.
+
+1. Open **Members**, then **Needs review**, and choose a tab.
+2. Press **Resolve…** under a name. For several, open **Bulk actions** and tick them.
+3. Choose one, and write a note:
+
+| Choice | What it does | Use it when |
+|---|---|---|
+| **By the renewal date** | The status follows the dates on their record: lapsed if the date has passed, active if it hasn't | The date on file is right |
+| **Keep active** | Active, with the new renewal date you enter | They did renew, and the record missed it |
+| **Give a grace year** | Active until the date you enter. The renewal date stays the same | The office has agreed to give them more time to renew |
+
+4. Press **Apply**, check the names, then **Yes, apply to …**.
+
+Nobody is emailed, but the public status changes at once. If a renewal was submitted on time, leave the status for the Renewal Committee's decision.
 
 ## Certificates, registry and verification
 
