@@ -1,0 +1,12 @@
+{
+  "name": "swspcp-tools",
+  "description": "Guides that help SWSPCP office staff use wetlandcert.org with Claude",
+  "owner": { "name": "Brand Engine" },
+  "plugins": [
+    {
+      "name": "swspcp-site-guide",
+      "source": "./plugins/swspcp-site-guide",
+      "description": "How wetlandcert.org and its review portal work, for SWSPCP office staff"
+    }
+  ]
+}

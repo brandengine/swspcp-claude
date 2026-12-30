@@ -1,0 +1,77 @@
+# Members, renewals and records
+
+## Accounts and old records
+
+Passwords from the old site don't work. Everyone creates a new account once, at https://www.wetlandcert.org/signup, then confirms their email address.
+
+- **Best:** they sign up with the email address we have on file. The site then asks "Is this you?" and links their old record.
+- **Different email:** they use **Find your record** on their account. The site links it or sends it to the office under **Record claims**.
+- **Second account by mistake:** they should sign in with the first one. They shouldn't start an application in the new, empty account.
+
+Dots beside a name in **Members**, the **Inbox** and **Needs review**: **blue** means they have an account on the new site. **Red** means an old record nobody has claimed yet. In **Find a person**, someone new to the program has no dot.
+
+**Record claims:** compare the request with the suggested records, then **Link this record**, or use **None of these?** to ask for more information or close it. Link only when something besides the name matches. A wrong link can be undone under **Decided**, unless the account has been used since.
+
+One person should have one record and one current certification. Earlier ones are history inside that record. If someone appears twice, report it. Don't create or edit a second record.
+
+## Correct a member's details
+
+Open the member, press **Edit** on the right group, change it, check the before and after, and save. Status and certification dates need a reason. Members change their own login email. Changes to a name or date of birth wait for the office's approval, under **Members**.
+
+**View as member** shows their account as they see it. Nothing can be changed while viewing.
+
+## Renewals
+
+A certification runs five years, and renewal opens a year before the renewal date. The member applies on their account.
+
+They need 10 points over the five years, at least 3.125 of them from categories B to G, plus the 2-hour ethics course and annual fees up to date. For what earns points, use the Standing Rules, Section 25 (Section 39 for WP).
+
+| Where they are | What they can do |
+|---|---|
+| Within a year before the date | Renew |
+| Up to a year past the date | Renew. The form adds a grace request, which the Renewal Committee decides |
+| More than a year past | Apply again as new, under the current rules |
+| Short on points or missing the ethics course | Submit with a **Request an exception** step. The committee votes on it |
+
+- **Exception requests can't cover unpaid annual fees.**
+- A renewal the office or a chair sent back stays open. The member fixes that one and doesn't start another. A renewal first submitted on or before the renewal date, then sent back, can be resubmitted without a grace request, however late that is.
+- An open renewal carried over from the old site can keep someone **Active (renewal pending)** until it's decided. This temporary rule stops after March 31, 2027.
+- After approval, the new date is five years from the old date, not from the approval.
+
+**Lapsed** means less than a year past the date. **Expired** means more than a year.
+
+**Senior** isn't a separate application. A PWS or WP with 15 or more years in good standing gets it when their renewal is approved.
+
+**A renewal reminder from the old system:** if its link ends in `renewal_application.html`, the old system sent it. The member can ignore that link and use their account on the new site. Tell Brand Engine that the old system is still sending them.
+
+## Annual fees
+
+- Members pay under **Payments** on their account: this year and last year.
+- Fees for 2026 and earlier were due January 1. From 2027, each is due on the month and day of the member's renewal date.
+- An unpaid fee doesn't change someone's status, but it can stop a renewal from being approved.
+- Amounts depend on the country and are listed at https://www.wetlandcert.org/fees. Don't quote one from memory.
+- The certification annual fee is separate from Society of Wetland Scientists membership dues.
+
+## Emeritus
+
+For retired PWS and WP holders: 65 or older with 10 years certified, or 60 or older with 15. They send a retirement statement and proof of age, and pay a one-time fee. It's for life: no renewals, and annual fees are optional.
+
+"Emeritus" at a university is not PWS Emeritus. Check the member's record says so before telling anyone they owe nothing.
+
+## Needs review
+
+This flag means an old record's status and renewal date disagree. Choose what's true, with a note: mark as lapsed, keep active with a new date, or give a grace year. Nobody is emailed, but the public status changes at once. If a renewal was submitted on time, leave the status for the Renewal Committee's decision.
+
+## Certificates, registry and verification
+
+- Members download their certificate, seal and card under **Certificates & seals** on their account.
+- If that section is missing, the certification isn't active, or the signers aren't set under **Certificates** in the portal.
+- Anyone can check a certification at https://www.wetlandcert.org/verify. The public list is https://www.wetlandcert.org/registry. Members choose what it shows. People in the EU, UK and Switzerland aren't listed.
+
+## Privacy requests
+
+Answer within 30 days, under **Privacy requests**. Each card shows what the person holds. An active member who asks for deletion must be willing to give up the certification. Deletion is permanent: check with Brand Engine first.
+
+## Not handled in the portal
+
+Short course applications and provider registrations aren't in the review portal yet. Don't give steps for them. Ask Brand Engine or the Short Course committee's chair.
