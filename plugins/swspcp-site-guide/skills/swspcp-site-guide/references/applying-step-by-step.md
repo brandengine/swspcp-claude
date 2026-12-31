@@ -67,8 +67,18 @@ The steps are **Your certification**, **Activities**, **Ethics course**, **Code 
 - **Request an exception,** when they're short on points or missing the ethics course. It asks for an explanation of 50 to 1,000 words.
 - **Grace period request,** when the renewal date has passed. It asks why it's late.
 
+**Activity dates:** renewals started since the afternoon of December 31, 2026 need a month and year for every activity. It's when the activity happened or ended. For a role they still hold, they use this month.
+
+These can leave the dates blank:
+
+- a renewal started before that, even if it's sent back later
+- an unfinished renewal carried over from the old site
+
+A date outside their five-year period doesn't stop them submitting. The committee sees it marked and decides.
+
 Where they get stuck:
 
+- an activity with no month and year, on a renewal that needs them
 - an activity with no document attached
 - the ethics course: a certificate uploaded without the date, or a date without the certificate
 - too many points from employment. Only 7 count, so at least 3 must come from something else

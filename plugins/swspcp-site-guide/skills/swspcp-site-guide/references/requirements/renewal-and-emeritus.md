@@ -32,6 +32,8 @@ The same for PWS, SPWS, WPIT, WP and WPT:
 Notes:
 
 - **Every activity needs a document** to support it. One file can support several activities.
+- **Activities should fall within the five years** that end on the renewal date. One dated outside is marked **Outside this period**. It doesn't stop the renewal and its points still count, but the committee decides whether to accept it.
+- **An ethics course taken outside the five years** shows the committee **Needs review**. It still counts 0.25 points.
 - **The ethics course** can be the program's own, on their account, or an equivalent. The program's own is recorded by itself. For another course, they give the date and upload the certificate.
 - **Don't count the ethics course twice.** If the date is filled in, it shouldn't also be listed as an activity.
 

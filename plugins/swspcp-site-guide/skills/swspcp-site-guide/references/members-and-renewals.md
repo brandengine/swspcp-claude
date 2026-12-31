@@ -44,6 +44,40 @@ They need 10 points over the five years, at least 3.125 of them from categories 
 
 **A renewal reminder from the old system:** if its link ends in `renewal_application.html`, the old system sent it. The member can ignore that link and use their account on the new site. Tell Brand Engine that the old system is still sending them.
 
+## The dates at the top of a renewal
+
+Every renewal in the review portal starts with a box of dates. Chairs, reviewers and Admins all see it. It shows:
+
+- when the person was last certified or renewed
+- their renewal date
+- the five-year period, which ends on that renewal date
+
+| What the box says | What it means |
+|---|---|
+| **Date missing** | Nothing is on file. With no renewal date, the period can't be worked out and activity dates aren't checked |
+| **Calculated by our import** | The old site kept no renewal date, so the new site set one: five years after the last date on file |
+| **No later renewal is on file** | The last date on file is too old to be the start of this period. A renewal in between may be missing |
+| **Check the renewal date** | The date on file may not be the one this renewal is for. See the steps below |
+
+**If it says "Check the renewal date":** the date may already have been moved ahead, or a renewal in between may be missing. Activity dates aren't marked until this is settled.
+
+1. **Don't approve the renewal yet.** Approving adds five years to the date on file, so a wrong date stays wrong.
+2. An Admin opens the member's record. Chairs and reviewers can't, so they ask the office.
+3. Compare the renewal date there with the dates in the box, the day this renewal was submitted, and the member's earlier renewals. Look for one already decided on the old site.
+4. If the date is wrong, press **Edit** beside **Certifications**, correct the renewal date and give a reason. If nobody can tell which date is right, ask the director.
+5. Go back to the renewal and check the box again. Approve only once the date is right.
+
+If the date turns out to be right but the message stays, the office tells the chair why before the decision.
+
+**Activity dates:** each activity shows when it happened or ended.
+
+- **Outside this period** means it falls before or after the five years.
+- **No date given** means the applicant left it blank, or the old form didn't ask.
+
+Neither one takes points away. The points still count, and the committee decides whether to accept the activity.
+
+**An ethics course outside the period** shows as **Needs review** in the checklist. It still counts its 0.25 points.
+
 ## Annual fees
 
 - Members pay under **Payments** on their account: this year and last year.

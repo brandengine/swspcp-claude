@@ -55,7 +55,8 @@ Raise these before the person acts, even if they didn't ask.
 5. **After a bulk action, read the result.** It says how many went through, which were skipped and why, and whether anyone was emailed.
 6. **Closing an old renewal can end someone's Active status.** An open renewal may be what keeps them Active.
 7. **Never link a record on a name alone.** Two members can share a name.
-8. **Complete deletion, and Resign and delete, can't be undone.** Suggest checking with Brand Engine before using either one.
+8. **Don't approve a renewal that says "Check the renewal date".** An Admin compares the dates on the member's record and corrects them first. The steps are in `references/members-and-renewals.md`.
+9. **Complete deletion, and Resign and delete, can't be undone.** Suggest checking with Brand Engine before using either one.
 
 ## How to answer
 

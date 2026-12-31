@@ -1,7 +1,7 @@
 {
   "name": "swspcp-site-guide",
   "displayName": "SWSPCP Site Guide",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Explains how wetlandcert.org and its review portal work, and helps SWSPCP office staff write replies to applicants, members, referees and reviewers.",
   "author": { "name": "Brand Engine" }
 }
