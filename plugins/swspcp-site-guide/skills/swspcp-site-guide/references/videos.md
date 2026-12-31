@@ -63,7 +63,7 @@ Send these only to people who work in the portal.
 | Fix a referee's email | Admins | https://videos.wetlandcert.org/fix-a-referees-email/v1.mp4 |
 | Remind people to finish | Admins | https://videos.wetlandcert.org/remind-people-to-finish/v3.mp4 |
 | Record a check, or waive a fee | Admins | https://videos.wetlandcert.org/record-a-check-or-waive-a-fee/v2.mp4 |
-| Change many at once | Admins | https://videos.wetlandcert.org/change-many-at-once/v4.mp4 |
+| Change many at once | Admins | https://videos.wetlandcert.org/change-many-at-once/v5.mp4 |
 | See what your bulk release did | Admins | https://videos.wetlandcert.org/see-what-your-bulk-release-did/v1.mp4 |
 | Did my assignments go through? | Admins | https://videos.wetlandcert.org/did-my-assignments-go-through/v2.mp4 |
 
@@ -84,6 +84,7 @@ Send these only to people who work in the portal.
 | Name changes, new records and people who leave | Admins | https://videos.wetlandcert.org/name-changes-new-records-and-people-who-leave/v2.mp4 |
 | Link someone to their old record | Admins | https://videos.wetlandcert.org/link-someone-to-their-old-record/v1.mp4 |
 | Clear “Needs review” | Admins | https://videos.wetlandcert.org/clear-needs-review/v3.mp4 |
+| Decide about one expired member | Admins | https://videos.wetlandcert.org/decide-about-one-expired-member/v1.mp4 |
 | Certificates | Admins | https://videos.wetlandcert.org/certificates/v2.mp4 |
 | Answer a privacy request | Admins | https://videos.wetlandcert.org/answer-a-privacy-request/v2.mp4 |
 
