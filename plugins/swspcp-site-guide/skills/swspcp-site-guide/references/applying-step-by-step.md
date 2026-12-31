@@ -74,7 +74,13 @@ These can leave the dates blank:
 - a renewal started before that, even if it's sent back later
 - an unfinished renewal carried over from the old site
 
-A date outside their five-year period doesn't stop them submitting. The committee sees it marked and decides.
+**Dates outside their five-year period:** the form says so as soon as they enter the date.
+
+- An activity outside the five years **won't count**. It stays on the list with 0 points.
+- One from after their renewal date, in a grace year, counts for now, and the committee checks it.
+- The ethics course follows the same rules.
+
+If that leaves them short, they need other activities from inside the five years, or the **Request an exception** step.
 
 Where they get stuck:
 

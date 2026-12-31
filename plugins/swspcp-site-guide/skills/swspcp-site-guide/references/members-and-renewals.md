@@ -24,7 +24,7 @@ Open the member, press **Edit** on the right group, change it, check the before 
 
 A certification runs five years, and renewal opens a year before the renewal date. The member applies on their account.
 
-They need 10 points over the five years, at least 3.125 of them from categories B to G, plus the 2-hour ethics course and annual fees up to date. What earns points is in `requirements/renewal-and-emeritus.md`.
+They need 10 points earned inside the five years that end on the renewal date, at least 3.125 of them from categories B to G, plus the 2-hour ethics course and annual fees up to date. What earns points is in `requirements/renewal-and-emeritus.md`.
 
 | Where they are | What they can do |
 |---|---|
@@ -54,12 +54,12 @@ Every renewal in the review portal starts with a box of dates. Chairs, reviewers
 
 | What the box says | What it means |
 |---|---|
-| **Date missing** | Nothing is on file. With no renewal date, the period can't be worked out and activity dates aren't checked |
+| **Date missing** | Nothing is on file. With no renewal date, the period can't be worked out, so activity dates aren't checked and every activity counts |
 | **Calculated by our import** | The old site kept no renewal date, so the new site set one: five years after the last date on file |
 | **No later renewal is on file** | The last date on file is too old to be the start of this period. A renewal in between may be missing |
 | **Check the renewal date** | The date on file may not be the one this renewal is for. See the steps below |
 
-**If it says "Check the renewal date":** the date may already have been moved ahead, or a renewal in between may be missing. Activity dates aren't marked until this is settled.
+**If it says "Check the renewal date":** the date may already have been moved ahead, or a renewal in between may be missing. Until this is settled, activity dates aren't marked and every activity counts.
 
 1. **Don't approve the renewal yet.** Approving adds five years to the date on file, so a wrong date stays wrong.
 2. An Admin opens the member's record. Chairs and reviewers can't, so they ask the office.
@@ -69,14 +69,19 @@ Every renewal in the review portal starts with a box of dates. Chairs, reviewers
 
 If the date turns out to be right but the message stays, the office tells the chair why before the decision.
 
-**Activity dates:** each activity shows when it happened or ended.
+**Activity dates:** each activity shows when it happened or ended. **Activities outside the five-year period don't count.** The site takes them off by itself.
 
-- **Outside this period** means it falls before or after the five years.
-- **No date given** means the applicant left it blank, or the old form didn't ask.
+| Tag | What it means | Do the points count? |
+|---|---|---|
+| **Outside this period: not counted** | It falls before the five years, or more than a year after the renewal date | No. It stays on the list with 0 points |
+| **After the renewal date: check** | It was done in the year after the renewal date (the grace year) | Yes, for now. It's marked for the reviewer to check |
+| **No date given** | The applicant left it blank, or the old form didn't ask | Yes. The checklist points it out |
 
-Neither one takes points away. The points still count, and the committee decides whether to accept the activity.
-
-**An ethics course outside the period** shows as **Needs review** in the checklist. It still counts its 0.25 points.
+- **A job or an office** counts unless its whole run falls outside the period.
+- **The ethics course** follows the same rule. One taken outside the period doesn't count its 0.25 points. If the renewal needs the course, the checklist says **Short**, as if there were none.
+- **Don't promise a member that grace-year work will count.** It does for now, and the committee checks it.
+- **Renewals from the old site** show the tag **Outside this period: doesn't count**. The site doesn't add up their points, and the totals shown are the applicant's own, so the reviewer takes the tagged ones off.
+- **Renewals decided before this rule started,** on the afternoon of December 31, 2026, keep the points they were decided with.
 
 ## Annual fees
 

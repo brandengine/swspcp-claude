@@ -37,7 +37,7 @@ Send these only to people who work in the portal.
 | Score an essay | Reviewers | https://videos.wetlandcert.org/score-an-essay/v2.mp4 |
 | When you can't do a review | Reviewers | https://videos.wetlandcert.org/when-you-cant-do-a-review/v2.mp4 |
 | When a review comes back to you | Reviewers | https://videos.wetlandcert.org/when-a-review-comes-back/v2.mp4 |
-| Review a renewal | Renewal Committee members | https://videos.wetlandcert.org/review-a-renewal/v1.mp4 |
+| Review a renewal | Renewal Committee members | https://videos.wetlandcert.org/review-a-renewal/v3.mp4 |
 | Vote on an exception request | Renewal Committee members, Renewal Committee chair | https://videos.wetlandcert.org/vote-on-an-exception-request/v2.mp4 |
 
 ### Deciding
@@ -48,7 +48,7 @@ Send these only to people who work in the portal.
 | Send an application back | Chairs | https://videos.wetlandcert.org/send-an-application-back/v1.mp4 |
 | Return a review to the reviewers | Chairs | https://videos.wetlandcert.org/return-a-review-to-the-reviewers/v2.mp4 |
 | Manage your committee | Chairs | https://videos.wetlandcert.org/manage-your-committee/v3.mp4 |
-| Decide a renewal | Renewal Committee chair | https://videos.wetlandcert.org/decide-a-renewal/v1.mp4 |
+| Decide a renewal | Renewal Committee chair | https://videos.wetlandcert.org/decide-a-renewal/v3.mp4 |
 | Decide an exception request | Renewal Committee chair | https://videos.wetlandcert.org/decide-an-exception-request/v2.mp4 |
 | Award Other points | Certification Standards chair | https://videos.wetlandcert.org/award-other-points/v2.mp4 |
 
@@ -86,7 +86,7 @@ Send these only to people who work in the portal.
 | Link someone to their old record | Admins | https://videos.wetlandcert.org/link-someone-to-their-old-record/v1.mp4 |
 | Clear “Needs review” | Admins | https://videos.wetlandcert.org/clear-needs-review/v3.mp4 |
 | Decide about one expired member | Admins | https://videos.wetlandcert.org/decide-about-one-expired-member/v1.mp4 |
-| Certificates | Admins | https://videos.wetlandcert.org/certificates/v2.mp4 |
+| Certificates | Admins | https://videos.wetlandcert.org/certificates/v3.mp4 |
 | Answer a privacy request | Admins | https://videos.wetlandcert.org/answer-a-privacy-request/v2.mp4 |
 
 ### Running the office
@@ -101,9 +101,9 @@ Send these only to people who work in the portal.
 
 | Video | For | Link |
 |---|---|---|
-| Settings: the basics | Admins | https://videos.wetlandcert.org/settings-basics/v3.mp4 |
-| Settings: how applications move | Admins | https://videos.wetlandcert.org/settings-how-applications-move/v2.mp4 |
-| Settings: emails | Admins | https://videos.wetlandcert.org/settings-emails/v2.mp4 |
-| Settings: old records and the Registry | Admins | https://videos.wetlandcert.org/settings-old-records-and-the-registry/v2.mp4 |
-| Settings: invoices and stamps | Admins | https://videos.wetlandcert.org/settings-invoices-and-stamps/v2.mp4 |
-| Settings: application forms | Admins | https://videos.wetlandcert.org/settings-application-forms/v2.mp4 |
+| Settings: the basics | Admins | https://videos.wetlandcert.org/settings-basics/v4.mp4 |
+| Settings: how applications move | Admins | https://videos.wetlandcert.org/settings-how-applications-move/v3.mp4 |
+| Settings: emails | Admins | https://videos.wetlandcert.org/settings-emails/v3.mp4 |
+| Settings: old records and the Registry | Admins | https://videos.wetlandcert.org/settings-old-records-and-the-registry/v3.mp4 |
+| Settings: invoices and stamps | Admins | https://videos.wetlandcert.org/settings-invoices-and-stamps/v3.mp4 |
+| Settings: application forms | Admins | https://videos.wetlandcert.org/settings-application-forms/v3.mp4 |
