@@ -18,7 +18,7 @@ These are the rules the form applies. Reviewers and the chair decide whether som
 |---|---|
 | Degree | A bachelor's degree or higher in any subject, with a transcript for each degree |
 | CV and publications | A CV, uploaded or typed. Publications listed or uploaded, or **None yet** ticked |
-| Essay | A statement of expertise, 500 to 1,000 words, on 1 to 3 areas from the Body of Knowledge. The Standing Rules differ: see below |
+| Essay | A statement of expertise, 250 to 1,000 words, on 1 to 3 areas from the Body of Knowledge |
 | References | 5, and at least 3 complete Form C. See below |
 | Code of Ethics | Agreed to and signed |
 
@@ -44,7 +44,7 @@ One person can fill more than one role. **3 of the 5 complete Form C, and at lea
 
 **Who reviews it:** the WP Review Sub-Panel, 3 reviewers.
 
-**The Standing Rules read differently:** the form asks for the essay length and Form Cs above. Section 39 says 250 to 1,000 words, and at least one Form C, from a PWS or WP. Check with the director or the WP Review Sub-Panel's chair before quoting either one to an applicant.
+**The Standing Rules read differently:** the form asks for three Form Cs, as above. Section 39 says at least one, from a PWS or WP. Check with the director or the WP Review Sub-Panel's chair before quoting the number to an applicant.
 
 **Fees (USD), the same as PWS**
 

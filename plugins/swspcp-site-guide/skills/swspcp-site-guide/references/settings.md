@@ -6,27 +6,28 @@ A setting changes the site for everyone. Suggest checking with Brand Engine befo
 
 ## Emails (the tab Settings opens on)
 
-**What's on and off** at the top lists every email switch with **On** or **Off**. Press one to jump to it.
+The top line says whether email is working, with **Send a test email to me**. Below it, **Every email** lists each email's name, who gets it, when it goes out, and **On**, **Off** or **Always on**. Search the list, or filter it.
 
-| On the page | What it does |
+**Press an email to open it.** You'll see its switch, its days, a preview, and **Send me this one**, which sends only you a copy. A few emails have wording you can edit. Turning a switch on or off asks first, and says what else that switch covers.
+
+These are the switches:
+
+| Switch | What it does |
 |---|---|
-| **Send a test email to me** | Shows whether email is working |
-| **Draft reminders** | Reminds people who started an application and didn't submit, at two set numbers of days |
-| **Renewal and lapse emails** | Reminders before a renewal date, and notices after it |
-| **Annual dues emails** | Reminders around each fee's due date |
-| **Decision emails** | Tells applicants about decisions, and reviewers and chairs about their work |
-| **Email the chair as each review comes in** | One switch for each committee |
-| **Admin daily digest** | One email a day to each Admin when something is waiting |
-| **Reference received emails** | Tells the applicant when a referee has finished |
-| **Reference reminders** | Reminds referees who haven't answered |
-| **Email imported members** | Lets automatic emails reach people carried over from the old site |
-| **Show new-system notice** | Adds a note about creating a new account to emails for people who have none yet |
-| **Payment requests** | The opening words of the Request payment email |
-| **Old-site reviews: summary** (under **Old-site reviews (to reviewers)**) | Off unless you turn it on. Sends each reviewer one email listing the applications from the old site that are now on their list: what's still to review with a due date, and what's already done. It goes when they're attached. Turning it on also sends what attached while it was off, with the next daily run |
-| **Email applicant: sending** (under **Email applicant (old-site applications)**) | Lets Admins send the Email applicant messages. Off unless an Admin turns it on. The wording of the three emails is here too |
-| **Committee launch invite** | Wording for a one-time invitation that Brand Engine sends |
-| **Preview every email in the layout** | See any email, and send one to yourself |
-| **Recently sent** | The latest renewal and annual fee emails |
+| **Unfinished application reminders** | Reminds people who started an application and didn't submit |
+| **Decision and review emails** | Tells applicants about decisions, and reviewers and chairs about their work. One switch for many emails |
+| **A review came in** | Tells the chair about each review except the last. One switch for each committee, and it needs **Decision and review emails** on |
+| **Reference received and declined** | Tells the applicant when a referee answers or says no |
+| **Reference reminders** | Reminds referees who haven't answered, and tells the applicant who is still to come |
+| **Renewal reminders** | Reminders before a renewal date, on the day, and as a grace year ends |
+| **Annual fee reminders** | Reminders around each annual fee's due date |
+| **Reviews from the old site** | Sends each reviewer one list of the old-site reviews that have joined their account. Turning it on also covers those that joined while it was off, with the next daily run |
+| **Email applicant: sending** | Lets Admins send the three Email applicant messages |
+| **Daily list of what's waiting** | One email to each Admin, on mornings when something is waiting |
+| **Include old-site members** (under **People from the old site**) | Lets renewal and annual fee reminders reach people from the old site who have no account yet |
+| **"Create your account" note** (under **People from the old site**) | Adds a note to emails going to people who have no account yet |
+
+**Test sends and what went out lately**, at the bottom, has test copies of the reminders and **Recently sent**.
 
 **Email applicant while it's off:** the **Email applicant** button (on an Inbox row under **Old site**, and on the application page) and **Email applicants** under **Bulk actions** still show previews. The page says **Sending is off**, and nothing can be sent.
 

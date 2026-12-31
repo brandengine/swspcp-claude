@@ -14,7 +14,8 @@ The same for PWS, SPWS, WPIT, WP and WPT:
 | Category | What earns points | Most that count |
 |---|---|---|
 | A. Employment | Each year: 2 points at 75% or more wetland work, 1.5 at 60–74%, 1 at 40–59%, 0.5 at 25–39%, none below 25% | 7 |
-| B. Training attended: wetland | Courses: 0.0625 an hour (0.5 for 8 hours), up to 2 a course. Webinars: 0.1 an hour | 7 |
+| B. Training attended: wetland courses | 0.0625 an hour (0.5 for 8 hours), up to 2 a course | 7 |
+| B. Training attended: wetland webinars | 0.1 an hour | 7, separate from courses |
 | B. Training attended: other professional topics | Courses: 0.03125 an hour (0.25 for 8 hours), up to 1 a course. Webinars: 0.1 an hour. The ethics course counts here, for 0.25 | 4 |
 | C. Wetland training taught | 0.0625 an hour, up to 2 a course | 8 |
 | D. Publications | Journal article: 2 as principal author or co-author, 1 as second author, 0.5 as junior author. Book or monograph: 4 as editor or principal author. Other roles are checked by a reviewer | 8 |
@@ -26,7 +27,6 @@ The same for PWS, SPWS, WPIT, WP and WPT:
 **The Standing Rules read differently on points.** The table shows what the form counts. Sections 25 and 39 differ in these ways, so check with the Renewal Committee's chair before quoting points to a member:
 
 - Course points are given "per 8 hours". The form counts every hour.
-- Wetland courses and webinars can each earn up to 7. The form gives them one shared limit of 7.
 - Training taught is treated like employment. The form counts the hours taught.
 
 Notes:

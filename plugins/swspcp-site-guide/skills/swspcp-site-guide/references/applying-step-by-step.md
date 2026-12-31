@@ -29,7 +29,7 @@ The form saves as they go. They can leave and come back with **Continue** on the
 | **Specialized wetland coursework** | Each course, with its hours and a syllabus, typed or uploaded | Listing meetings or symposia, which don't count, or a course with no syllabus |
 | **Experience** | Each job, with dates, the percentage on wetland work, and duties | Experience that's too old, before the degree, or mostly not wetland work. Duties need at least 15 words |
 | **CV, publications and activities** | A CV, and a list of publications | With no publications, they have to tick **None yet** |
-| **Statement of expertise** (PWS, WP and upgrades) | The essay, and 1 to 3 areas | Fewer than 500 words or more than 1,000 |
+| **Statement of expertise** (PWS, WP and upgrades) | The essay, and 1 to 3 areas | Fewer than 500 words (250 for WP and the upgrade to WP) or more than 1,000 |
 | **References** | Each person's name, email and role, and who will complete Form C | The most common problem. See below |
 | **Review** | Check everything, see the fee, and submit | Thinking they're done before they press the last button |
 
