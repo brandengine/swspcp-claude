@@ -61,6 +61,7 @@ Send these only to people who work in the portal.
 | Replace a reviewer | Admins | https://videos.wetlandcert.org/replace-a-reviewer/v3.mp4 |
 | Change a reviewer or the chair | Admins | https://videos.wetlandcert.org/change-a-reviewer-or-the-chair/v2.mp4 |
 | Fix a referee's email | Admins | https://videos.wetlandcert.org/fix-a-referees-email/v1.mp4 |
+| Send a referee a new link | Admins | https://videos.wetlandcert.org/send-a-referee-a-new-link/v1.mp4 |
 | Remind people to finish | Admins | https://videos.wetlandcert.org/remind-people-to-finish/v3.mp4 |
 | Record a check, or waive a fee | Admins | https://videos.wetlandcert.org/record-a-check-or-waive-a-fee/v2.mp4 |
 | Change many at once | Admins | https://videos.wetlandcert.org/change-many-at-once/v5.mp4 |
