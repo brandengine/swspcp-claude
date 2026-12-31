@@ -28,7 +28,10 @@ Bulk actions work one committee at a time. New PWS and WPIT applications are the
    - **Close — no longer pursuing** needs a note. Don't use it on old renewals without checking each one.
 3. Tick the applications in the list, or **Select all** in this view. Only rows the action applies to have a box.
 4. To release, choose the **Chair of record** and tick the reviewers, then press **Apply**. To assign, press **Preview**, check the table, then **Apply**.
-5. When releasing, tick **Email the chair and reviewers (one email each, listing their new applications)** if you want the site to tell them. It starts unticked, and needs **Decision emails** on in Settings.
+5. Check who will be emailed. **Email the chair and reviewers (one email each, listing their new applications)** starts ticked, for both releasing and assigning.
+   - The line beside **Apply** says who that is, such as **This will email 1 chair and 4 reviewers.** Skipped applications aren't in anyone's email.
+   - Untick the box if nobody should be emailed. Then tell the chair and reviewers yourself.
+   - **Decision and review emails** must be on in Settings. If they're off, the line says so.
 6. **Read the result.** It says how many went through, which were skipped or refused and why, and who was emailed. If it says **Nobody was emailed**, tell the chair and reviewers yourself.
 
 If the page says **We didn't get an answer**, check **Bulk changes** before trying again.
@@ -53,7 +56,7 @@ Handle PWS and WP applications separately from ones that need fewer reviewers, b
 3. Each person is listed as **Done**, **Skipped** or **Not done**. The **Why** column gives the reason.
 4. Fix the reason and release those again.
 
-For someone who'd rather watch: **See what your bulk release did**, https://videos.wetlandcert.org/see-what-your-bulk-release-did/v1.mp4
+For someone who'd rather watch: **See what your bulk release did**, https://videos.wetlandcert.org/see-what-your-bulk-release-did/v1.mp4. It was made when the email box started unticked, so it says to tick it. The box now starts ticked.
 
 **Undo this batch** on the same page puts back every application that hasn't moved on since.
 

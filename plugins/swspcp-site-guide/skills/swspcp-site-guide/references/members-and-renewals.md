@@ -70,10 +70,12 @@ This flag means an old record's status and renewal date disagree. The office dec
 | Choice | What it does | Use it when |
 |---|---|---|
 | **By the renewal date** | The status follows the dates on their record: lapsed if the date has passed, active if it hasn't | The date on file is right |
-| **Keep active** | Active, with the new renewal date you enter | They did renew, and the record missed it |
-| **Give a grace year** | Active until the date you enter. The renewal date stays the same | The office has agreed to give them more time to renew |
+| **Keep active** | Active through the new renewal date you enter | They did renew, and the record missed it |
+| **Give a grace year** | Active through the date you enter. The renewal date stays the same | The office has agreed to give them more time to renew |
 
 4. Press **Apply**, check the names, then **Yes, apply to …**.
+
+**The date you enter is the last full day.** It ends at midnight Eastern time. To let someone renew through March 31, enter March 31, not April 1. The same goes for a renewal date typed under **Profile** on the member page.
 
 Nobody is emailed, but the public status changes at once. If a renewal was submitted on time, leave the status for the Renewal Committee's decision.
 
